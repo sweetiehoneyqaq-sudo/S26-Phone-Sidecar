@@ -1,0 +1,11 @@
+{
+  "display_name": "S26 Ultra 小手机",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "S26 Custom",
+  "version": "4.8.0",
+  "homePage": ""
+}
