@@ -1,11 +1,11 @@
-# 🌸 S26 Ultra K-POP 小手机 (v5.0.1 独立大升级版)
+# 🌸 S26 Ultra K-POP 小手机 (v5.0.4 独立大升级版)
 
 ## 安装与覆盖说明
-1. 解压 `S26-Phone-Sidecar-v5.0.1.zip`，确认文件夹层级为 `S26-Phone-Sidecar/manifest.json` 后放进酒馆 `public/scripts/extensions/third-party/` 目录（覆盖原 `S26-Phone-Sidecar` 可自动保留你旧版 v4.11.5 的全部存档、设置、壁纸、表情包与美化方案，并将旧 KKT 记录无损迁入永久库）。
+1. 解压 `S26-Phone-Sidecar-v5.0.4.zip`，确认文件夹层级为 `S26-Phone-Sidecar/manifest.json` 后放进酒馆 `public/scripts/extensions/third-party/` 目录（覆盖原 `S26-Phone-Sidecar` 可自动保留你旧版 v4.11.5 的全部存档、设置、壁纸、表情包与美化方案，并将旧 KKT 记录无损迁入永久库）。
 
-## v5.0.1 核心升级亮点
+## v5.0.4 核心升级亮点
 - **8 大 K-POP 原生 App 完整保留**：日历行程、Theqoo、KakaoTalk、Pann、Instagram、X、TikTok、YouTube + 7 个 App 桌面红点角标持久化（点过不再复现）。
-- **全新原创 K-POP KakaoTalk 界面与美化**：
+- **全新原创 K-POP KakaoTalk 界面与美化（参考允许二创的【小爪机kkt】，零第三方果冻代码）**：
   - 3 种气泡造型切换（`💬 经典小尾巴` / `🫧 柔和圆润` / `✨ 轻透磨砂`）+ 6 套 K-POP 配色预设 + 三路气泡自由取色 + 实时预览；
   - **人物头像本地上传**：自动收录「我」、单人联系人及群聊/双人私聊中出现过的所有艺人角色，支持手机相册上传或链接替换，单人聊点顶栏也可快捷换头像；
   - **双发送键互动**：`↵` 仅上屏显示「未读」方便连发，`✈` 确认发送触发单次 API 2~5 条短消息回复（回复后自动变「已读」，绝不注入正文）；支持直接发表情包与照片/语音/定位/转账/引用；
