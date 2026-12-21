@@ -1,6 +1,6 @@
 # 🌸 S26 Ultra K-POP 小手机 (v5.0.6 独立大升级版)
 
-## 安装与覆盖说明（与帝国高中小手机 100% 物理隔离）
+## 安装与覆盖说明
 1. 解压 `S26-Phone-Sidecar-v5.0.6.zip`，确认文件夹层级为 `S26-Phone-Sidecar/manifest.json` 后放进酒馆 `public/scripts/extensions/third-party/` 目录（覆盖原 `S26-Phone-Sidecar` 可自动保留你旧版 v4.11.5 的全部存档、设置、壁纸、表情包与美化方案，并将旧 KKT 记录无损迁入永久库）。
 
 ## v5.0.6 核心升级亮点
